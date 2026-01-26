@@ -1,8 +1,6 @@
 # Olá, eu sou o Pedro José Lages! 👋
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/render?type=thicker&color=00d2ff&secondaryColor=9d50bb&text=MaximusDev&fontSize=70&animation=fadeIn&fontAlignY=38&theme=dark" alt="Banner MaximusDev" />
-</div>
+![Header](./your-header-image-name.jpg)
 
 ### 🚀 Desenvolvedor em Transição de Carreira | Estudante Autodidata
 
