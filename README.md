@@ -23,13 +23,17 @@ Minha maior motivação é minha filha e a vontade de transformar café em solu�
 
 ### 📊 Estatísticas do GitHub
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=MaximusPedroDev&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&show_icons=true&locale=pt-br&theme=dark#gh-dark-mode-only)
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=MaximusPedroDev&show_icons=true&locale=pt-br&theme=radical)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MaximusPedroDev&show_icons=true&locale=pt-br&theme=dark#gh-dark-mode-only)](https://github.com/anuraghazra/github-readme-stats)
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/streak?username=MaximusPedroDev&locale=pt-br&theme=radical)
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=MaximusPedroDev&repo=MaximusPedroDev&show_icons=true&locale=pt-br&theme=dark#gh-dark-mode-only)](https://github.com/MaximusPedroDev/MaximusPedroDev)
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=MaximusPedroDev&langs_count=8&locale=pt-br&layout=compact&theme=radical)
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=MaximusPedroDev&repo=Estudos&show_icons=true&locale=pt-br&theme=dark#gh-dark-mode-only&description_lines_count=3)](https://github.com/MaximusPedroDev/MaximusPedroDev)
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/pin/?username=MaximusPedroDev&repo=github-readme-stats-fast&theme=radical)
+
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/pin/?username=MaximusPedroDev&repo=Estudos&theme=radical)
+
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/pin/?username=MaximusPedroDev&repo=MaximusPedroDev&theme=radical)
 
 > **Nota:** Se os gráficos acima estiverem vazios, é porque estou reorganizando meus repositórios. Em breve estarão cheios de novos projetos! 🧹✨
 
